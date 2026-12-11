@@ -8,74 +8,40 @@
 </head>
 <body>
   <header id="header-section">
-    <h1 id="welcome-message">Welcome to my website!</h1>
+    <h1 id="welcome-message">Joseph Kawabata</h1>
     <p id="description">
-      My name is Joseph Kawabata, and I'm currently a fourth-year Financial Mathematics and Economics student at the University of Victoria. The purpose of this website is to showcase the various projects I've created. These projects are related to my areas of interest: math and finance. Enjoy!
-    </p>  
+      I'm a Financial Mathematics and Economics student at the University of Victoria (graduating 2028). The purpose of this website is to showcase the various projects I've created. These projects are related to my areas of interest: math and finance. Enjoy!
+    </p>
   </header>
 
   <div id="profile-pic-container">
     <img
-      src="https://github.com/josephkawabata/personal/blob/main/pic.jpg?raw=true"
+      src="pic.jpg"
       alt="Profile Picture"
       id="profile-pic"
     />
   </div>
 
-  <div id="projects">
-    <table>
-      <thead>
-        <tr>
-          <th>Project Link</th>
-          <th>Description</th>
-        </tr>
-      </thead>
-      <tbody>
+  <main id="projects">
+    <div class="project-grid">
+      <article class="project-card">
+        <h2><a href="https://josephkawabata.github.io/montecarloretirement/" target="_blank" rel="noopener">Monte Carlo Retirement Simulator</a></h2>
+        <p>A retirement calculator that estimates the probability of your savings lasting for all of your retirement.</p>
+        <p class="tools">Tools used: Python, JavaScript, HTML, CSS</p>
+      </article>
 
-        <tr>
-          <td>
-            <a href="https://josephkawabata.github.io/montecarloretirement/" target="_blank" >Monte Carlo Retirement Simulator</a</a
-            >
-          </td>
-          <td>A retirement calculator that 
-            estimates the probability of your savings lasting for all of your retirement.
-          
-          <br>
-          <br>
-          Tools used: Python, JavaScript, HTML, CSS
-        </td>
-        </tr>
+      <article class="project-card">
+        <h2><a href="https://docs.google.com/spreadsheets/d/1mECb5aCkA_ar5_D8zKTuBmdPTSBsgu0Aiv0Pz6En9fo/edit?gid=0#gid=0" target="_blank" rel="noopener">Dollar-Cost Averaging Calculator</a></h2>
+        <p>A spreadsheet that pulls data from Google Finance. Transparently shows how investment returns are calculated when using a dollar-cost averaging strategy.</p>
+        <p class="tools">Tools used: Google Sheets, Google Finance</p>
+      </article>
 
-        <tr>
-          <td>
-            <a href="https://docs.google.com/spreadsheets/d/1mECb5aCkA_ar5_D8zKTuBmdPTSBsgu0Aiv0Pz6En9fo/edit?gid=0#gid=0" target="_blank" >Dollar-Cost Averaging Calculator</a</a
-            >
-          </td>
-          <td>A spreadsheet that pulls data from Google Finance. Transparently shows how investment returns are calculated when using a dollar-cost averaging strategy.
-            <br>
-            <br>
-            Tools used: Google Sheets, Google Finance
-          </td>
-        </tr>
-        <tr>
-          <td>
-            <a
-            href="https://josephkawabata.github.io/mathpractice/" target="_blank"
-            >Math Skills Trainer</a
-            >
-          </td>
-          <td>A website for those looking to sharpen their math skills.
-
-            <br>
-            <br>
-            Tools used: JavaScript, HTML, CSS
-          </td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <script src="script.js"></script>
+      <article class="project-card">
+        <h2><a href="https://josephkawabata.github.io/mathpractice/" target="_blank" rel="noopener">Math Skills Trainer</a></h2>
+        <p>A website with practice questions on the math you should still be able to do, for those looking to sharpen their math skills.</p>
+        <p class="tools">Tools used: JavaScript, HTML, CSS</p>
+      </article>
+    </div>
+  </main>
 </body>
-
 </html>
